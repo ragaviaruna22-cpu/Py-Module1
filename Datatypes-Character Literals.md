@@ -9,8 +9,8 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 ```py
-x='T'
-y='a'
+x = 'T'
+y = 'a'
 print(x)
 print(y)
 ```
