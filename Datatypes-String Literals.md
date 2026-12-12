@@ -10,7 +10,7 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 ```py
-men_stepped_on_the_moon=int(input())
+men_stepped_on_the_moon = int(input())
 print(men_stepped_on_the_moon)
 ```
 ## Output
