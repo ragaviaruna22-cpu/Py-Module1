@@ -13,8 +13,8 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 ```py
-a=int(input())
-b=int(input())
+a = int(input())
+b = int(input())
 x=complex(a,b)
 print(x)
 print(float(x.real))
